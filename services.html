@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - NexGen IT Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .fade-in { animation: fadeIn 1s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .hover-scale { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-scale:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); }
+        .section-gradient { background: linear-gradient(180deg, #f9fafb 0%, #f3f4f6 100%); }
+        .btn-primary { transition: background-color 0.3s ease, transform 0.2s ease; }
+        .btn-primary:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body class="font-inter bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="logo-bg.png" alt="NexGen IT Services Logo" height="50px" width="50px">
+                <div class="text-3xl font-bold text-blue-900">NexGen IT Services</div>
+            </div>
+            <div class="space-x-8 text-lg font-medium">
+                <a href="index.html" class="text-gray-700 hover:text-blue-700 transition">Home</a>
+                <a href="services.html" class="text-blue-700 font-semibold">Services</a>
+                <a href="about.html" class="text-gray-700 hover:text-blue-700 transition">About</a>
+                <a href="contact.html" class="text-gray-700 hover:text-blue-700 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-24">
+        <div class="container mx-auto px-4 text-center fade-in">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight">Our IT Services</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto leading-relaxed">Discover our comprehensive range of IT solutions designed to optimize your business operations, enhance security, and drive growth.</p>
+            <a href="contact.html" class="bg-yellow-400 text-gray-900 px-8 py-3 rounded-full font-semibold btn-primary">Request a Quote</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 section-gradient">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-12 fade-in">Comprehensive IT Solutions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md hover-scale">
+                    <h3 class="text-2xl font-semibold text-blue-900 mb-4">IT Consulting & Strategy</h3>
+                    <ul class="text-gray-600 list-disc list-inside space-y-3">
+                        <li>IT Infrastructure Design: Build robust, scalable, and secure IT systems tailored to your business.</li>
+                        <li>Technology Roadmaps: Strategic planning to align technology with your business objectives.</li>
+                        <li>Cloud Integration: Seamless transition to AWS, Azure, or Google Cloud for enhanced performance and cost efficiency.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover-scale">
+                    <h3 class="text-2xl font-semibold text-blue-900 mb-4">Network Setup & Configuration</h3>
+                    <ul class="text-gray-600 list-disc list-inside space-y-3">
+                        <li>Local Area Network (LAN) Design: Optimized cabling and configuration for robust connectivity.</li>
+                        <li>Wide Area Network (WAN): Seamless connectivity solutions across multiple locations.</li>
+                        <li>Wireless Networking: Secure and reliable Wi-Fi setups for your business environment.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover-scale">
+                    <h3 class="text-2xl font-semibold text-blue-900 mb-4">Server Installation & Configuration</h3>
+                    <ul class="text-gray-600 list-disc list-inside space-y-3">
+                        <li>Server Hardware and Software Setup: Customized server deployments for small to enterprise-level needs.</li>
+                        <li>Virtualization Services: Implement VMware, Hyper-V, or other technologies to optimize server utilization.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover-scale">
+                    <h3 class="text-2xl font-semibold text-blue-900 mb-4">Cybersecurity Services</h3>
+                    <ul class="text-gray-600 list-disc list-inside space-y-3">
+                        <li>Network Security: Firewalls, intrusion detection systems, and secure VPNs to protect your network.</li>
+                        <li>Endpoint Security: Protection for all devices connecting to your network.</li>
+                        <li>Data Backup & Disaster Recovery: Regular backups and recovery plans for critical data.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover-scale">
+                    <h3 class="text-2xl font-semibold text-blue-900 mb-4">Cloud Solutions</h3>
+                    <ul class="text-gray-600 list-disc list-inside space-y-3">
+                        <li>Cloud Hosting: Secure and efficient hosting for your applications and data.</li>
+                        <li>Office 365 & G Suite Management: Migration and management of cloud-based productivity tools.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover-scale">
+                    <h3 class="text-2xl font-semibold text-blue-900 mb-4">IT Support & Managed Services</h3>
+                    <ul class="text-gray-600 list-disc list-inside space-y-3">
+                        <li>24/7 Helpdesk Support: Immediate assistance to resolve technical issues.</li>
+                        <li>Managed IT Services: Full management of your IT environment for optimal performance.</li>
+                        <li>Remote IT Support: Secure troubleshooting to keep operations uninterrupted.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover-scale">
+                    <h3 class="text-2xl font-semibold text-blue-900 mb-4">Hardware Transport Services</h3>
+                    <ul class="text-gray-600 list-disc list-inside space-y-3">
+                        <li>Secure Transportation: Safe delivery of critical IT infrastructure including servers, switches, routers, firewalls, storage devices, network appliances, racks, and enclosures.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-20">
+        <div class="container mx-auto px-4 text-center fade-in">
+            <h2 class="text-4xl font-bold mb-6 tracking-tight">Ready to Optimize Your IT?</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto leading-relaxed">Let NexGen IT Services deliver tailored solutions to enhance your business operations. Contact us for a free consultation.</p>
+            <div class="flex justify-center space-x-6 text-lg">
+                <a href="tel:+17323099173" class="text-yellow-400 hover:text-yellow-300 transition flex items-center">
+                    <i class="fas fa-phone-alt mr-2"></i>(732) 309-9173
+                </a>
+                <a href="mailto:m.mirza@nexgen.it-tech" class="text-yellow-400 hover:text-yellow-300 transition flex items-center">
+                    <i class="fas fa-envelope mr-2"></i>m.mirza@nexgen.it-tech
+                </a>
+            </div>
+            <p class="mt-4 text-gray-200">Edison, NJ 08817</p>
+            <a href="contact.html" class="mt-8 inline-block bg-yellow-400 text-gray-900 px-8 py-3 rounded-full font-semibold btn-primary">Request a Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="tel:+17323099173" class="flex items-center text-gray-300 hover:text-white transition">
+                    <i class="fas fa-phone-alt mr-2"></i>(732) 309-9173
+                </a>
+                <a href="mailto:m.mirza@nexgen.it-tech" class="flex items-center text-gray-300 hover:text-white transition">
+                    <i class="fas fa-envelope mr-2"></i>m.mirza@nexgen.it-tech
+                </a>
+                <span class="flex items-center text-gray-300">
+                    <i class="fas fa-map-marker-alt mr-2"></i>Edison, NJ 08817
+                </span>
+            </div>
+            <p class="text-sm">&copy; 2025 NexGen IT Services. All rights reserved.</p>
+            <div class="mt-4 space-x-4">
+                <a href="privacy.html" class="text-gray-300 hover:text-white transition">Privacy Policy</a>
+                <a href="terms.html" class="text-gray-300 hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

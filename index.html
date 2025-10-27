@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NexGen IT Services - Empowering Your Business</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .fade-in { animation: fadeIn 1s ease-in; }
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+    .hover-scale { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .hover-scale:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.15); }
+    .carousel { overflow: hidden; position: relative; }
+    .carousel-inner { display: flex; transition: transform 0.6s ease; }
+    .carousel-item { flex: 0 0 33.33%; }
+    @media (max-width: 768px) { .carousel-item { flex: 0 0 100%; } }
+    .section-divider {
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(to right, #2563eb, #3b82f6);
+      margin: 1rem auto 3rem;
+      border-radius: 2px;
+    }
+    .gradient-bg {
+      background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="logo-bg.png" alt="NexGen IT Services Logo" height="50px" width="50px">
+                <div class="text-3xl font-bold text-blue-900">NexGen IT Services</div>
+            </div>
+            <div class="space-x-8 text-lg font-medium">
+                <a href="index.html" class="text-blue-700 hover:text-blue-700 font-semibold">Home</a>
+                <a href="services.html" class="text-grey-700 transition">Services</a>
+                <a href="about.html" class="text-gray-700 hover:text-blue-700 transition">About</a>
+                <a href="contact.html" class="text-gray-700 hover:text-blue-700 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Hero -->
+  <section class="gradient-bg text-white py-28 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-20"></div>
+    <div class="container mx-auto px-6 text-center relative z-10 fade-in">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Innovative IT Solutions for Your Business</h1>
+      <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto text-gray-200">Tailored, secure, and scalable technology solutions to drive your success in the digital era.</p>
+      <a href="contact.html" class="bg-yellow-400 text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition hover:shadow-lg">Get a Free Quote</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center">Who We Are</h2>
+      <div class="section-divider"></div>
+      <div class="flex flex-col md:flex-row items-center gap-10">
+        <div class="md:w-1/2">
+          <p class="text-lg text-gray-600 mb-5">Founded by <span class="font-semibold text-blue-700">Mohammad S. Mirza</span>, a seasoned IT expert with over five years of experience, NexGen IT Services is your trusted partner for innovative technology solutions.</p>
+          <p class="text-lg text-gray-600 mb-6">From small businesses to enterprises, we deliver customized strategies that align with your unique goals, backed by a customer-centric approach and a commitment to excellence.</p>
+          <a href="about.html" class="inline-block text-blue-600 font-semibold hover:underline">Learn More About Our Journey →</a>
+        </div>
+        <div class="md:w-1/2">
+          <img src="https://via.placeholder.com/500x320?text=Team+Collaboration" class="rounded-xl shadow-xl hover-scale" alt="Team Collaboration">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Carousel -->
+  <section class="py-20 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center">Our Core Services</h2>
+      <div class="section-divider"></div>
+      <div class="carousel">
+        <div class="carousel-inner" id="servicesCarousel">
+          <!-- Repeat service items -->
+          <div class="carousel-item px-4">
+            <div class="glass p-8 rounded-xl shadow hover-scale text-center">
+              <i class="fa-solid fa-lightbulb text-4xl text-blue-600 mb-4"></i>
+              <h3 class="text-2xl font-semibold mb-2">IT Consulting & Strategy</h3>
+              <p class="text-gray-600">Custom IT infrastructure design, roadmaps, and cloud integration aligned to your goals.</p>
+            </div>
+          </div>
+          <div class="carousel-item px-4">
+            <div class="glass p-8 rounded-xl shadow hover-scale text-center">
+              <i class="fa-solid fa-network-wired text-4xl text-blue-600 mb-4"></i>
+              <h3 class="text-2xl font-semibold mb-2">Network Setup</h3>
+              <p class="text-gray-600">Optimized LAN/WAN, wireless networking, and seamless connectivity.</p>
+            </div>
+          </div>
+          <div class="carousel-item px-4">
+            <div class="glass p-8 rounded-xl shadow hover-scale text-center">
+              <i class="fa-solid fa-server text-4xl text-blue-600 mb-4"></i>
+              <h3 class="text-2xl font-semibold mb-2">Server Installation</h3>
+              <p class="text-gray-600">Tailored server setup, virtualization, and cost-effective performance.</p>
+            </div>
+          </div>
+          <div class="carousel-item px-4">
+            <div class="glass p-8 rounded-xl shadow hover-scale text-center">
+              <i class="fa-solid fa-shield-halved text-4xl text-blue-600 mb-4"></i>
+              <h3 class="text-2xl font-semibold mb-2">Cybersecurity</h3>
+              <p class="text-gray-600">Firewalls, endpoint protection, and data security.</p>
+            </div>
+          </div>
+          <div class="carousel-item px-4">
+            <div class="glass p-8 rounded-xl shadow hover-scale text-center">
+              <i class="fa-solid fa-cloud text-4xl text-blue-600 mb-4"></i>
+              <h3 class="text-2xl font-semibold mb-2">Cloud Solutions</h3>
+              <p class="text-gray-600">Secure hosting & SaaS management for efficiency.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a href="services.html" class="text-blue-600 font-semibold hover:underline text-lg">Explore All Services →</a>
+      </div>
+    </div>
+
+    <script>
+      const carousel = document.getElementById('servicesCarousel');
+      let currentIndex = 0;
+      const items = carousel.children;
+      const totalItems = items.length;
+      const visibleItems = window.innerWidth > 768 ? 3 : 1;
+
+      function moveCarousel() {
+        currentIndex = (currentIndex + 1) % (totalItems - visibleItems + 1);
+        carousel.style.transform = `translateX(-${currentIndex * (100 / visibleItems)}%)`;
+      }
+      setInterval(moveCarousel, 3000);
+    </script>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center">Why Partner with NexGen?</h2>
+      <div class="section-divider"></div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 text-center">
+        <div class="hover-scale p-6 rounded-xl bg-gray-50 shadow">
+          <div class="text-5xl text-blue-600 mb-4">🛠</div>
+          <h3 class="text-xl font-semibold mb-2">Proven Expertise</h3>
+          <p class="text-gray-600">5+ years tackling complex IT challenges with confidence.</p>
+        </div>
+        <div class="hover-scale p-6 rounded-xl bg-gray-50 shadow">
+          <div class="text-5xl text-blue-600 mb-4">🔧</div>
+          <h3 class="text-xl font-semibold mb-2">Customized Solutions</h3>
+          <p class="text-gray-600">Tailored IT strategies designed for your unique business needs.</p>
+        </div>
+        <div class="hover-scale p-6 rounded-xl bg-gray-50 shadow">
+          <div class="text-5xl text-blue-600 mb-4">🤝</div>
+          <h3 class="text-xl font-semibold mb-2">Customer-First</h3>
+          <p class="text-gray-600">Building lasting partnerships with exceptional service.</p>
+        </div>
+        <div class="hover-scale p-6 rounded-xl bg-gray-50 shadow">
+          <div class="text-5xl text-blue-600 mb-4">⏰</div>
+          <h3 class="text-xl font-semibold mb-2">24/7 Support</h3>
+          <p class="text-gray-600">Always available, whenever you need us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="gradient-bg text-white py-20 text-center">
+    <h2 class="text-4xl font-bold mb-4">Ready to Transform Your IT?</h2>
+    <p class="text-lg mb-8 max-w-2xl mx-auto">Contact NexGen IT Services today and get a customized solution that drives your business forward.</p>
+    <div class="flex justify-center gap-6 flex-wrap">
+      <a href="tel:+17323099173" class="text-yellow-400 hover:text-yellow-500 text-lg">📞 (732) 309-9173</a>
+      <a href="mailto:m.mirza@nexgen.it-tech" class="text-yellow-400 hover:text-yellow-500 text-lg">📧 m.mirza@nexgen.it-tech</a>
+    </div>
+    <p class="mt-3 text-gray-200">Edison, NJ 08817</p>
+    <a href="contact.html" class="mt-8 inline-block bg-yellow-400 text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition hover:shadow-lg">Request a Consultation</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-12">
+    <div class="container mx-auto px-6 text-center">
+      <div class="flex justify-center space-x-6 mb-6 flex-wrap">
+        <a href="tel:+17323099173" class="flex items-center hover:text-white"><i class="fas fa-phone-alt mr-2"></i>(732) 309-9173</a>
+        <a href="mailto:m.mirza@nexgen.it-tech" class="flex items-center hover:text-white"><i class="fas fa-envelope mr-2"></i>m.mirza@nexgen.it-tech</a>
+        <span class="flex items-center"><i class="fas fa-map-marker-alt mr-2"></i>Edison, NJ 08817</span>
+      </div>
+      <p class="text-sm">&copy; 2025 NexGen IT Services. All rights reserved.</p>
+      <div class="mt-4 space-x-4">
+        <a href="privacy.html" class="hover:text-white">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-white">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

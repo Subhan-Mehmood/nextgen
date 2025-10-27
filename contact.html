@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact NexGen IT Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .fade-in { animation: fadeIn 1s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body class="font-inter bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="logo-bg.png" alt="NexGen IT Services Logo" height="50px" width="50px">
+                <div class="text-3xl font-bold text-blue-900">NexGen IT Services</div>
+            </div>
+            <div class="space-x-8 text-lg font-medium">
+                <a href="index.html" class="text-gray-700 hover:text-blue-700 transition">Home</a>
+                <a href="services.html" class="text-grey-700 transition">Services</a>
+                <a href="about.html" class="text-gray-700 hover:text-blue-700 transition">About</a>
+                <a href="contact.html" class="text-blue-700 hover:text-blue-700 font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-center text-gray-800 mb-6 fade-in">Get in Touch</h1>
+            <p class="text-lg text-gray-600 text-center max-w-3xl mx-auto mb-12">We’re here to help you transform your IT systems. Fill out the form below, or reach out directly to discuss your needs and get a customized solution.</p>
+            <div class="flex flex-col md:flex-row gap-12">
+                <!-- Contact Form -->
+                <div class="md:w-2/3">
+                    <div class="bg-gray-100 p-8 rounded-lg shadow-lg fade-in">
+                        <h2 class="text-2xl font-semibold text-blue-900 mb-6">Request a Quote</h2>
+                        <div action="#" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="name" name="name" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-600 focus:border-blue-600" placeholder="Your Name" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="email" name="email" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-600 focus:border-blue-600" placeholder="your.email@example.com" required>
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-600 focus:border-blue-600" placeholder="(123) 456-7890">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                                <textarea id="message" name="message" rows="5" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-blue-600 focus:border-blue-600" placeholder="Tell us about your IT needs..." required></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">Submit Request</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Contact Information -->
+                <div class="md:w-1/3">
+                    <div class="bg-gray-100 p-8 rounded-lg shadow-lg fade-in">
+                        <h2 class="text-2xl font-semibold text-blue-900 mb-6">Contact Information</h2>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-phone-alt text-blue-600 mr-3"></i>
+                                <a href="tel:+17323099173" class="text-gray-700 hover:text-blue-600">(732) 309-9173</a>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope text-blue-600 mr-3"></i>
+                                <a href="mailto:m.mirza@nexgen.it-tech" class="text-gray-700 hover:text-blue-600">m.mirza@nexgen.it-tech</a>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-blue-600 mr-3"></i>
+                                <span class="text-gray-700">Edison, NJ 08817</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="bg-blue-900 text-white py-20">
+        <div class="container mx-auto px-4 text-center fade-in">
+            <h2 class="text-4xl font-bold mb-6">Ready to Transform Your IT?</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto">Let NexGen IT Services help you build a secure and efficient IT infrastructure. Contact us today for a free consultation.</p>
+            <a href="#top" class="inline-block bg-yellow-400 text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">Back to Form</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="tel:+17323099173" class="flex items-center text-gray-400 hover:text-white">
+                    <i class="fas fa-phone-alt mr-2"></i>(732) 309-9173
+                </a>
+                <a href="mailto:m.mirza@nexgen.it-tech" class="flex items-center text-gray-400 hover:text-white">
+                    <i class="fas fa-envelope mr-2"></i>m.mirza@nexgen.it-tech
+                </a>
+                <span class="flex items-center text-gray-400">
+                    <i class="fas fa-map-marker-alt mr-2"></i>Edison, NJ 08817
+                </span>
+            </div>
+            <p class="text-sm">&copy; 2025 NexGen IT Services. All rights reserved.</p>
+            <div class="mt-4 space-x-4">
+                <a href="privacy.html" class="text-gray-400 hover:text-white">Privacy Policy</a>
+                <a href="terms.html" class="text-gray-400 hover:text-white">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
